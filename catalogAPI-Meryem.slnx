@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AppTests/AppTests.csproj" />
+  <Project Path="catalogAPI-Meryem/catalogAPI-Meryem.csproj" />
+  <Project Path="IntegrationTests/IntegrationTests.csproj" Id="377fb8fa-ae84-445a-a441-d4997424dd59" />
+</Solution>

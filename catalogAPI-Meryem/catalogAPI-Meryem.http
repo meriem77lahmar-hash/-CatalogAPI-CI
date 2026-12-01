@@ -1,0 +1,6 @@
+@catalogAPI_Meryem_HostAddress = http://localhost:5293
+
+GET {{catalogAPI_Meryem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
