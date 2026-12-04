@@ -16,8 +16,8 @@
             else
                 if (n == 0 || n == 1)
                 {
-                    // return 1;
-                    return n;
+                    return 1;
+                    //return n;
                 }
 
             int result = 1;
